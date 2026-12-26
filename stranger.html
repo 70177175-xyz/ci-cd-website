@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stranger Things 5 - Fatima Umar</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;overflow-x:hidden}
+.topnav{display:flex;justify-content:space-between;padding:15px 30px;font-size:11px;letter-spacing:2px;opacity:.7}
+.topnav b{color:#e60000;font-size:16px}
+.hero{height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.hero small{letter-spacing:6px;opacity:.7;font-size:11px}
+.hero h1{font-size:70px;line-height:.9;color:transparent;-webkit-text-stroke:2px #e60000;text-shadow:0 0 25px rgba(230,0,0,.7);margin:20px 0 10px}
+.hero p{letter-spacing:5px;font-size:12px;opacity:.8}
+.btn{border:2px solid #e60000;color:#fff;padding:13px 25px;background:transparent;cursor:pointer;font-weight:bold;letter-spacing:2px;margin-top:25px}
+.btn:hover{background:#e60000}
+.section{padding:70px 20px;max-width:1000px;margin:auto;text-align:center}
+.section h2{font-size:36px;color:#e60000;margin-bottom:15px}
+.section p{font-size:14px;line-height:1.7;opacity:.85;max-width:700px;margin:auto}
+.cards{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;margin-top:35px}
+.card{border:1px solid #e60000;padding:22px;width:290px;text-align:left;background:#080808}
+.card h3{color:#e60000;margin-bottom:12px;font-size:16px}
+.card p{font-size:13px;text-align:left}
+.rift{border-top:1px solid #222;border-bottom:1px solid #222}
+.dev{margin-top:30px;letter-spacing:6px;font-size:12px;opacity:.7}
+.dev b{color:#e60000;letter-spacing:6px}
+/* Upside Down - Green Mode */
+body.upside{background:#020a02}
+body.upside .card,body.upside .section,body.upside .hero{background:#020a02}
+body.upside h1,body.upside h2,body.upside h3,body.upside .btn,body.upside .dev b,body.upside .topnav b{color:#00ff66 !important;-webkit-text-stroke:2px #00ff66 !important;text-shadow:0 0 25px rgba(0,255,102,.7) !important;border-color:#00ff66 !important}
+body.upside .btn:hover{background:#00ff66;color:#000}
+body.upside .card{border-color:#00ff66}
+</style>
+</head>
+<body>
+
+<div class="topnav"><span><b>V</b></span><span>SURVIVORS &nbsp; THE NIGHT SIDE OF &nbsp; <b>JOIN US</b></span></div>
+
+<div class="hero" id="hero">
+<small>THE BEGINNING OF THE END</small>
+<button class="btn" onclick="document.getElementById('final').scrollIntoView({behavior:'smooth'})">ENTER SEASON 5</button>
+<h1>STRANGER<br>THINGS 5</h1>
+<p>ONE LAST RIDE - 2025</p>
+<button class="btn" onclick="toggleUpside()" id="upsideBtn">ENTER THE UPSIDE DOWN</button>
+</div>
+
+<div class="section" id="final">
+<h2>The Final Stand</h2>
+<p>Hawkins is ready for one last battle. Eleven, Will and the whole party are back together for the final fight.</p>
+<div class="cards">
+<div class="card"><h3>ELEVEN / JANE</h3><p>The ultimate weapon. The only one capable of closing the gates. Her powers are stronger than ever, but the cost is higher than ever.</p></div>
+<div class="card"><h3>WILL BYERS</h3><p>He can feel the Upside Down. His connection to Vecna is the key to the final battle. The party needs him now more than ever.</p></div>
+<div class="card"><h3>VECNA / 001</h3><p>The first. The creator of the Upside Down. He has waited too long and now he wants to destroy Hawkins completely.</p></div>
+</div>
+</div>
+
+<div class="section rift">
+<h2>The Mega Rift</h2>
+<p>Vecna has failed. The barrier between our world and the Upside Down has collapsed. The sky is red, the spores are everywhere, and the final battle for existence has begun.</p>
+<div class="dev">DEVELOPED BY <b>FATIMA UMAR</b></div>
+</div>
+
+<div class="section"><p style="font-size:12px;letter-spacing:3px">© 2026 FATIMA UMAR | STRANGER THINGS FAN PAGE</p></div>
+
+<script>
+function toggleUpside(){
+  document.body.classList.toggle('upside');
+  let b=document.getElementById('upsideBtn');
+  b.innerText=document.body.classList.contains('upside') ? 'BACK TO HAWKINS' : 'ENTER THE UPSIDE DOWN';
+}
+</script>
+</body>
+</html>
